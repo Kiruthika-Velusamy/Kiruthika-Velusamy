@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kiruthika Velusamy 👋
+*Senior QA Automation Engineer | Playwright | Python | API Testing*
 
-<!--
-**Kiruthika-Velusamy/Kiruthika-Velusamy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+8 years in QA, specialising in modern test automation 
+frameworks, API contract testing and AI-assisted quality engineering.
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+Playwright · Python · pytest · API Testing · GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- AI-driven visual regression testing
+- Performance testing with k6
+
+## 🔗 Connect
+[LinkedIn](https://www.linkedin.com/in/kiruthika-velusamy-8a93aa1b0)
